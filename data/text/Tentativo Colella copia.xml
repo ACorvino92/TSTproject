@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schema/tei_cp.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Il caso de "La Maschera"</title>
+                <author ref="#R.C.">Roberto Colella</author>
+                <respStmt>
+
+                    <resp>Responsabile progetto</resp>
+                    <persName ref="#A.C.">Antonio Corvino</persName>
+                </respStmt>
+                <respStmt>
+
+                    <resp>Codifica</resp>
+                    <persName ref="#C.S.">Claudia Simeone</persName>
+                  
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Unisob</publisher>
+                <pubPlace>Napoli</pubPlace>
+                <date>2025</date>
+                <availability>
+                    <p>Questa risorsa digitale è liberamente accessibile per uso personale o scientifico. Ogni uso commerciale è vietato</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                    <msDesc>
+                        <msIdentifier>
+                               <settlement>Napoli</settlement>
+                                    <repository>Archivio personale di Roberto Colella</repository>
+                                        </msIdentifier>
+                                                <msContents>
+                                    <msItem>
+                                        <locus from="1r" to="2r">1r - 2r</locus>
+                                        <title type="work" subtype="prose">Pullecenella</title>
+                                    </msItem>
+                                    <msItem>
+                                        <locus from="3r" to="4v">3r - 4v</locus>
+                                        <title type="work" subtype="prose">Amarcord</title>
+                                    </msItem>
+                                </msContents>
+                                <physDesc>
+                                    <objectDesc>
+                                        <supportDesc>
+                                            <p>Il codice è costituito da tre fogli in <material>carta</material> con il testo scritto su <emph>verso</emph> e <emph>recto</emph>, suddiviso in versi.</p>
+                                        </supportDesc>
+                                    </objectDesc>
+                                    <handDesc>
+                                        <handNote scribe="Colella" xml:id="A1">Mano di Roberto Colella</handNote>
+                                    </handDesc>
+                                </physDesc>
+                            </msDesc>
+                <listPerson>
+                    <head>Lista Persone</head>
+                    <person xml:id="R.C.">
+                        <persName>
+                            <forename>Roberto</forename>
+                            <surname>Colella</surname></persName>
+                        <sex>M</sex>
+                        <occupation>Cantautore</occupation>
+                    </person>
+                    <person xml:id="A.C.">
+                        <persName>
+                            <forename>Antonio </forename>
+                            <surname>Corvino</surname></persName>
+                        <sex>M</sex>
+                        <occupation>Docente</occupation>
+                    </person> 
+                    <person xml:id="C.S.">
+                        <persName>
+                            <forename>Claudia</forename> 
+                            <surname>Simeone</surname></persName>
+                        <sex>F</sex>
+                        <occupation>Studentessa</occupation>
+                    </person>
+                    <person xml:id="Pulecenella">
+                        <persName>
+                            <surname>Pulcinella</surname>
+                        </persName>
+                        <sex>M</sex>
+                        <note>Pulcinella è una maschera napoletana della commedia dell'arte</note>
+                    </person>
+                    <person xml:id="Vicchiariell">
+                        <persName>
+                            <genName>Anziani</genName>
+                        </persName>
+                        <sex>M</sex>
+                        <note>Espediente dell'autore per indicare un gruppo di persone anziane che interagiscono tra loro</note>
+                    </person>
+                </listPerson>
+                <listPlace>
+                    <head>Lista dei luoghi</head>
+                    <place xml:id="vicolelalleria">
+                        <settlement type="località">Vicolo dell'allegria</settlement>
+                        <note>Si propone in via ipotetica l'identificazione con un vicolo della città di <placeName ref="#Napoli">Napoli</placeName></note>
+                    </place>
+                    <place xml:id="Napoli">
+                        <settlement type="località">città</settlement>
+                    </place>
+                </listPlace>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+
+    <text n="'O_vicolo_'e_l'allerìa" xml:id="PLCN">
+        <front>
+        <p>Il prototipo di edizione presenta la riproduzione di una parte di un quaderno di proprietà dell'artista, corrispondenti alle canzoni del primo album. 
+            L’edizione presenta la riproduzione del quaderno, nel quale si possono notare le decisioni autoriali di responsabilità del Colella. Le carte scelte per il prototipo sono quelle corrispondenti a due canzoni. 
+            Sono disponibili due tipi di visualizzazione del testo:</p>
+        <p>   1) Edizione diplomatica: si tratta di una resa elettronica fedele della morfologia del manoscritto, evidenziando la genesi dell'opera da parte dell'autore</p>
+        
+        <p>   2) Traduzione: il lettore può scegliere, la versione tradotta in italiano, dove si è anche provveduto a razionalizzare l’uso della punteggiatura, 
+            di maiuscole e minuscole.</p>
+        </front>
+        <body>
+            <div xml:id="Pullecenella">
+                <pb n="1r" xml:id="fol_1" facs="data/images/single/fol_1r.JPG"/>
+                <head> &#9753; <persName ref="#Pulecenella">PULLECENELLA</persName> &#9753;</head>
+                <lg type="verse">
+                    <l n="1">
+                        <add place="inline">SIM - SOL - SIm - <del>SI</del> <add place="inline">LA</add></add> <lb/>
+                        <choice>
+                            <orig xml:lang="neap"><persName ref="#Pulecenella">Pullecenell</persName> chiagne, <persName ref="#Pulecenella">pullecenella</persName> rire<lb/></orig>
+                            <reg xml:lang="it"><persName ref="#Pulecenella">Pulcinella</persName> piange, <persName ref="#Pulecenella">pulcinella</persName> ride<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="2">
+                        <add place="inline">MIm - RE - LA</add><lb/>
+                        <choice>
+                            <orig xml:lang="neap"><persName ref="#Pulecenella">pullecenell</persName> è stanc e nun o dice<lb/></orig>
+                            <reg xml:lang="it"><persName ref="#Pulecenella">pulcinella</persName> è stanco e non lo dice<lb/></reg>
+                        </choice>
+                    <lb/>
+                    </l>
+                    <l n="3">
+                        <choice>
+                            <orig xml:lang="neap">co cuppulon ncap adda passà a nuttat<lb/></orig>
+                            <reg xml:lang="it">con la coppola in testa deve passare la notte<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="4">
+                        <add place="inline">MIm - RE - LA</add><lb/>
+                        <choice>
+                            <orig xml:lang="neap">s'assett pijie o fiasch s'mbriaca e<lb/></orig>
+                            <reg xml:lang="it">si siede prende il fiasco si ubriaca e<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="5">
+                        <choice>
+                            <orig xml:lang="neap">po distratt ma cuntent se<lb/></orig>
+                            <reg xml:lang="it">poi distratto ma contento se<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="6">
+                        <choice>
+                            <orig xml:lang="neap">ne va pa via ricenn <add place="margin">SOL</add><lb/></orig>
+                            <reg xml:lang="it">ne va per la strada dicendo<lb/></reg>
+                        </choice>
+                    <lb/>
+                    </l>
+                    <l n="7">
+                        <add place="inline">SIm - SOL - RE - LA</add><lb/>
+                        <choice>
+                            <orig xml:lang="neap">è cos 'e nient je me ne vac pa strada<lb/></orig>
+                            <reg xml:lang="it">non è niente io me ne vado per la strada<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="8">
+                        <choice>
+                            <orig xml:lang="neap">mìa<lb/></orig>
+                            <reg xml:lang="it">mia<lb/></reg>
+                        </choice>
+                        <lb/>
+                    </l>
+                    <l n="9">
+                        <choice>
+                            <orig xml:lang="neap">vien cummè te port int <placeName ref="#vicolelalleria">'o vicolo</placeName><lb/></orig>
+                            <reg xml:lang="it">vieni con me ti porto nel <placeName ref="#vicolelalleria">vicolo</placeName><lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="10">
+                        <choice>
+                            <orig xml:lang="neap"><placeName ref="#vicolelalleria">e l'allerìa</placeName><lb/></orig>
+                            <reg xml:lang="it"><placeName ref="#vicolelalleria">dell'allegria</placeName><lb/></reg>
+                        </choice>
+                        <lb/>
+                    </l>
+                    <l n="11">
+                        <choice>
+                            <orig xml:lang="neap">tant chiù ner ra mezzanotte un<lb/></orig>
+                            <reg xml:lang="it">tanto più nera della mezzanotte non<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="12">
+                        <choice>
+                            <orig xml:lang="neap">po venì<lb/></orig>
+                            <reg xml:lang="it">può venire<lb/></reg>
+                        </choice>
+                    </l>
+                </lg>
+                         <pb n="1v" xml:id="fol_2" facs="data/images/single/fol_1v.JPG"/>
+                <lg type="verse">
+                    <l n="1">
+                        <choice>
+                            <orig xml:lang="neap">o trov miezz a piazz<lb/></orig>
+                            <reg xml:lang="it">lo trovi in piazza<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="2">
+                        <choice>
+                            <orig xml:lang="neap"><del type="erased">a</del> e sonà 'o mandulin<lb/></orig>
+                            <reg xml:lang="it">e suona il mandolino<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="3">
+                        <choice>
+                            <orig xml:lang="neap">ma a gent o guard stuort,<lb/></orig>
+                            <reg xml:lang="it">ma la gente lo guarda male,<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="4">
+                        <choice>
+                            <orig xml:lang="neap">nun o vuless attuorn,<lb/></orig>
+                            <reg xml:lang="it">non lo vorrebbe attorno,<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="5">
+                        <choice>
+                            <orig xml:lang="neap">cu tutt sta miseria ognun pensa a se'<lb/></orig>
+                            <reg xml:lang="it">con tutta questa povertà ognuno pensa a sè<lb/></reg>
+                        </choice>
+                    </l>
+                    <lb/>
+                    <l n="6">
+                        <choice>
+                            <orig xml:lang="neap">Si sa l'aria è pesante<lb/></orig>
+                            <reg xml:lang="it">Si è a conoscenza che l'atmosfera è pesante<lb/></reg>
+                        </choice> 
+                    </l>
+                    <l n="7">
+                        <choice>
+                            <orig xml:lang="neap">ca nun ce sta pacienz<lb/></orig>
+                            <reg xml:lang="it">che non c'è pazienza<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="8">
+                    <choice>
+                        <orig xml:lang="neap">pa smania e avè coccos<lb/></orig>
+                        <reg xml:lang="it">per l'ansia di avere qualcosa<lb/></reg>
+                    </choice>
+                    </l>
+                    <l n="9">
+                        <choice>
+                            <orig xml:lang="neap">tutt quant vann e press...<lb/></orig>
+                            <reg xml:lang="it">tutti vanno di fretta...<lb/></reg>
+                        </choice>
+                    </l>
+                    <lb/>
+                    <l n="10">
+                        <choice>
+                            <orig xml:lang="neap">mentre <del type="erased">iss</del> va cantann ancor<lb/></orig>
+                            <reg xml:lang="it">mentre lui continua a cantare ancora<lb/></reg>
+                        </choice>
+                    </l>
+                </lg>
+                    <pb n="2r" xml:id="fol_3" facs="data/images/single/fol_2r.JPG"/>
+                <lg type="verse">
+                    <l n="1">
+                        <choice>
+                            <orig xml:lang="neap"><persName ref="#Pulecenella">pullecenell</persName> chiagne<lb/></orig>
+                            <reg xml:lang="it"><persName ref="#Pulecenella">pulcinella</persName> piange<lb/></reg> 
+                        </choice>
+                    </l>
+                    <l n="2">
+                        <choice>
+                            <orig xml:lang="neap"><persName ref="#Pulecenella">pullecenella</persName> rire<lb/></orig>
+                            <reg xml:lang="it"><persName ref="#Pulecenella">pulcinella</persName> ride<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="3">
+                        <choice>
+                            <orig xml:lang="neap"><persName ref="#Pulecenella">pullecenell</persName> è stanc e nun 'o dice<lb/></orig>
+                            <reg xml:lang="it"><persName ref="#Pulecenella">pulcinella</persName> è stanco e non lo dice<lb/></reg>
+                        </choice>
+                        <lb/>
+                    </l>
+                    <l n="4">
+                        <choice>
+                            <orig xml:lang="neap">co cuppulon ncap,<lb/></orig>
+                            <reg xml:lang="it">con la coppola in testa,<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="5">
+                        <choice>
+                            <orig xml:lang="neap">adda passà a nuttat<lb/></orig>
+                            <reg xml:lang="it">deve passare la notte<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="6">
+                        <choice>
+                            <orig xml:lang="neap">s'assetta pijià o fiasch, si mbriaca<lb/></orig>
+                            <reg xml:lang="it">si siede prende il fiasco, si ubriaca<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="7">
+                        <choice>
+                            <orig xml:lang="neap">e po distratt ma cuntent se<lb/></orig>
+                            <reg xml:lang="it">e poi distratto ma contento se<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="8">
+                        <choice>
+                            <orig xml:lang="neap">ne va pa via ricenn<lb/></orig>
+                            <reg xml:lang="it">ne va per la strada dicendo<lb/></reg>
+                        </choice>
+                        <lb/>
+                    </l>
+                    <l n="9">
+                        <choice>
+                            <orig xml:lang="neap">è cos 'e nient je mene vac<lb/></orig>
+                            <reg xml:lang="it">non è niente io me ne vado<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="10">
+                        <choice>
+                            <orig xml:lang="neap">pa strada mia...<lb/></orig>
+                            <reg xml:lang="it">per la mia strada...<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="11">
+                        <choice>
+                            <orig xml:lang="neap">...vien cummè te port int 'o<lb/></orig>
+                            <reg xml:lang="it">...vieni con me ti porto nel<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="12">
+                        <choice>
+                            <orig xml:lang="neap"><placeName ref="#vicolelalleria">vicolo e l'allerìa</placeName><lb/></orig>
+                            <reg xml:lang="it"><placeName ref="#vicolelalleria">vicolo dell'allegria</placeName><lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="13">
+                        <choice>
+                            <orig xml:lang="neap">tant chiù nera 'ra mezzanotte<lb/></orig>
+                            <reg xml:lang="it">tanto più nera della mezzanotte<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="14">
+                        <choice>
+                            <orig xml:lang="neap">un po venì...<lb/></orig>
+                            <reg xml:lang="it">non può venire...<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="15">
+                        <choice>
+                            <orig xml:lang="neap">tant chiù nere ra mezzanotte<lb/></orig>
+                            <reg xml:lang="it">tanto più nera della mezzanotte<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="16">
+                        <choice>
+                            <orig xml:lang="neap">un po venì...<lb/></orig>
+                            <reg xml:lang="it">non può venire...<lb/></reg>
+                        </choice>
+                    </l>
+                </lg>
+            </div>
+            <div xml:id="Amarcord">
+                <pb n="3r" xml:id="fol_01" facs="data/images/single/fol_4r.JPG"/>
+                <head> &#9753; AMARCORD &#9753;</head>
+                <lg type="verse">
+                    <l n="1">
+                        <choice>
+                            <orig xml:lang="neap">Stevm la, proprio la sott a statua<lb/></orig>
+                            <reg xml:lang="it">Eravamo lì, proprio lì, sotto la statua<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="2">
+                        <choice>
+                            <orig xml:lang="neap">nun può capì a ce penza quant è bell<lb/></orig>
+                            <reg xml:lang="it">non puoi capire quanto è bello pensarci<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="3">
+                        <choice>
+                            <orig xml:lang="neap">sì sul o tiemp nun fosse passat<lb/></orig>
+                            <reg xml:lang="it">se solo il tempo non fosse passato<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="4">
+                        <choice>
+                            <orig xml:lang="neap">stessm ancora a fuma nu spiniell<lb/></orig>
+                            <reg xml:lang="it">staremmo ancora a fumare uno spinello<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="5">
+                        <choice>
+                            <orig xml:lang="neap">e a nun pensà chiù a e uerr<lb/></orig>
+                            <reg xml:lang="it">e a non pensare più alle guerre<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="6">
+                        <choice>
+                            <orig xml:lang="neap">pensav 'e sai quanti vot pensav<lb/></orig>
+                            <reg xml:lang="it">pensavo e sai quante volte pensavo<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="7">
+                        <choice>
+                            <orig xml:lang="neap">che na chitarra cagnava coccos<lb/></orig>
+                            <reg xml:lang="it">che una chitarra cambiasse qualcosa<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="8">
+                        <choice>
+                            <orig xml:lang="neap">Fin quand 'aier po m'aggio scetato<lb/></orig>
+                            <reg xml:lang="it">Fin quando ieri poi mi son svegliato<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="9">
+                        <choice>
+                            <orig xml:lang="neap">a chilli suonn arò <del>te scet</del> t'<add place="below"></add>aizz surat<lb/></orig>
+                            <reg xml:lang="it">da quei sogni dove ti svegli sudato<lb/></reg>
+                        </choice>
+                    </l>
+                </lg> 
+                <pb n="3v" xml:id="fol_02" facs="data/images/single/fol_3v.JPG"/>
+                <desc>RIT</desc><lb/>
+                <lg type="verse">
+                    <l n="1">
+                        <choice>
+                            <orig xml:lang="neap">Ah m'arricord 'e te<lb/> <add place="inline">MI SIm REm LA</add><lb/></orig>
+                            <reg xml:lang="it">Ah mi ricordo di te<lb/></reg>
+                        </choice>
+                        <lb/>
+                    </l>
+                    <l n="2">
+                    <choice>
+                        <orig xml:lang="neap">Ah m'arricord 'e te guardann<lb/></orig>
+                        <reg xml:lang="it">Ah mi ricordo di te guardando<lb/></reg>
+                    </choice>
+                </l>
+                <l n="3">
+                    <choice>
+                        <orig xml:lang="neap">'o mare e si sagliè o cafè<lb/></orig>
+                        <reg xml:lang="it">e se sale il caffè<lb/></reg>
+                    </choice>
+                </l>
+                <l n="4">
+                    <choice>
+                        <orig xml:lang="neap">pozz sentì l'addore<lb/></orig>
+                        <reg xml:lang="it">posso sentire l'odore<lb/></reg>
+                    </choice>
+                </l>
+                <l n="5">
+                    <choice>
+                        <orig xml:lang="neap">pozz sentì l'amare e sta <placeName ref="#Napoli">città</placeName><lb/></orig>
+                        <reg xml:lang="it">posso sentire l'amaro di questa <placeName ref="#Napoli">città</placeName><lb/></reg>
+                    </choice>
+                </l>
+                <l n="6">
+                    <choice>
+                        <orig xml:lang="neap">pozz sentì o calore 'e sta <placeName ref="#Napoli">città</placeName><lb/></orig>
+                        <reg xml:lang="it">posso sentire il calore di questa <placeName ref="#Napoli">città</placeName><lb/></reg>
+                    </choice>
+                </l>
+                    <lb/>
+                <l n="7">
+                    <choice>
+                        <orig xml:lang="neap">e pens pure a chill uocchije tuoje<lb/></orig>
+                        <reg xml:lang="it">e penso anche a quei tuoi occhi<lb/></reg>
+                    </choice>
+                </l>
+                <l n="8">
+                    <choice>
+                        <orig xml:lang="neap">scure<lb/></orig>
+                        <reg xml:lang="it">scuri<lb/></reg>
+                    </choice>
+                </l>
+                <l n="9">
+                    <choice>
+                        <orig xml:lang="neap">ormai cunsumate pecche hann<lb/></orig>
+                        <reg xml:lang="it">ormai consumati perchè hanno<lb/></reg>
+                    </choice>
+                </l>
+                <l n="10">
+                    <choice>
+                        <orig xml:lang="neap">chiagnut<lb/></orig>
+                        <reg xml:lang="it">pianto<lb/></reg>
+                    </choice>
+                </l>
+                <l n="11">
+                    <choice>
+                        <orig xml:lang="neap"><del>guardann</del> <add place="margin">perdenn</add> a un 're figlie che<lb/></orig>
+                        <reg xml:lang="it">perdendo uno dei figli che<lb/></reg>
+                    </choice>
+                </l>
+                <l n="12">
+                    <choice>
+                        <orig xml:lang="neap">parte <del type="erased">insieme</del> <add place="above">appriess</add> a ati mille<lb/></orig>
+                        <reg xml:lang="it">parte dietro ad altri mille<lb/></reg>
+                    </choice>
+                </l>
+                <l n="13">
+                    <choice>
+                        <orig xml:lang="neap">ca se ne so gliut (jut)<lb/></orig>
+                        <reg xml:lang="it">che se ne sono andati<lb/></reg>
+                    </choice>
+                </l>
+                </lg>
+                <pb n="4v" xml:id="fol_03" facs="data/images/single/fol_4v.JPG"/>
+                <lg type="verse">
+                    <l n="1">
+                        <choice>
+                            <orig xml:lang="neap">ma dint a sacc (ormai)(sì) teng <lb/></orig>
+                            <reg xml:lang="it">ma in tasca (oramai)(sì) possiedo<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="2">
+                        <choice>
+                            <orig>na certezz<lb/></orig>
+                            <reg>una certezza<lb/></reg>
+                        </choice>
+                        <lb/>
+                    </l>
+                    <l n="3">
+                        <choice>
+                            <orig xml:lang="neap">e intant mo stong for a un bar<lb/></orig>
+                            <reg xml:lang="it">e intanto ora sono fuori ad un bar<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="4">
+                        <choice>
+                            <orig xml:lang="neap">e c'a chitarra faccio e cuncertini<lb/></orig>
+                            <reg xml:lang="it">e con la chitarra faccio dei concertini<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="5">
+                        <choice>
+                            <orig xml:lang="neap">pe tutte chille ca stann mbriac<lb/></orig>
+                            <reg xml:lang="it">per tutti quelli che sono ubriachi<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="6">
+                        <choice>
+                            <orig xml:lang="neap">e s'arretiran a prime matina<lb/></orig>
+                            <reg xml:lang="it">esi ritirano a prima mattina<lb/></reg>
+                        </choice>
+                    </l>
+                    <lb/>
+                    <l n="7">
+                        <choice>
+                            <orig xml:lang="neap">ce sta chi ha perz a salut po vino<lb/></orig>
+                            <reg xml:lang="it">c'è chi ha perso la salute a causa del vino<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="8">
+                        <choice>
+                            <orig xml:lang="neap">chi invece pecche è malat d'ammore<lb/></orig>
+                            <reg xml:lang="it">chi invece perchè è malato d'amore<lb/></reg>
+                        </choice>
+                    </l>
+                    <lb/>
+                    <l n="9">
+                        <choice>
+                            <orig xml:lang="neap">e po ce stann duje o tre <persName ref="Vicchiariell">vicchiariell</persName><lb/></orig>
+                            <reg xml:lang="it">e poi ci sono due o tre <persName ref="Vicchiariell">anziani</persName><lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="10">
+                        <choice>
+                            <orig xml:lang="neap"><add place="inline">*</add>ca so ancora giuvan e cantan<lb/></orig>
+                            <reg xml:lang="it">che sono ancora giovani e cantano<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="11">
+                        <choice>
+                            <orig xml:lang="neap">Ahhh m'arricord e te<lb/></orig>
+                            <reg xml:lang="it">Ahh mi ricordo di te<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="12">
+                        <choice>
+                            <orig xml:lang="neap"><add place="inline">*</add>ca giran rir'n e cantan<lb/></orig>
+                            <reg xml:lang="it">che girano ridono e cantano<lb/></reg>
+                        </choice>
+                    </l>
+                    <l n="13">
+                        <choice>
+                            <orig xml:lang="neap">che na scarpa mo song scarpon<lb/></orig>
+                            <reg xml:lang="it">che una scarpa ora è uno scarpone<lb/></reg>
+                        </choice>
+                    </l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>
